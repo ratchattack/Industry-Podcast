@@ -391,5 +391,18 @@
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
+
+  <item>
+    <title>Week of Nov 22-29, 2026</title>
+    <description><![CDATA[TSMC weighs Texas for a $22.6 billion chip fab, the pressures on America's tool and die shops and its workforce, and a new round of proposed tariffs on 14 trading partners.]]></description>
+    <pubDate>Mon, 30 Nov 2026 13:44:44 +0000</pubDate>
+    <enclosure url="https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-nov-22---nov-29/2026.-.Week.of.Nov.22.-.Nov.29.m4a" length="19961848" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-nov-22---nov-29/2026.-.Week.of.Nov.22.-.Nov.29.m4a</guid>
+    <itunes:title>Week of Nov 22-29, 2026</itunes:title>
+    <itunes:summary><![CDATA[TSMC weighs Texas for a $22.6 billion chip fab, the pressures on America's tool and die shops and its workforce, and a new round of proposed tariffs on 14 trading partners.]]></itunes:summary>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
