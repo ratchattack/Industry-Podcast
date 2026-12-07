@@ -404,5 +404,18 @@
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
+
+  <item>
+    <title>Week of Nov 29 - Dec 06, 2026</title>
+    <description><![CDATA[Amazon's nearly $2 billion satellite factory in Seattle, a wave of foreign manufacturers investing in North America, and the new federal permitting reform law.]]></description>
+    <pubDate>Mon, 07 Dec 2026 00:33:10 +0000</pubDate>
+    <enclosure url="https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-nov-29---dec-06/2026.-.Week.of.Nov.29.-.Dec.06.m4a" length="19898463" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-nov-29---dec-06/2026.-.Week.of.Nov.29.-.Dec.06.m4a</guid>
+    <itunes:title>Week of Nov 29 - Dec 06, 2026</itunes:title>
+    <itunes:summary><![CDATA[Amazon's nearly $2 billion satellite factory in Seattle, a wave of foreign manufacturers investing in North America, and the new federal permitting reform law.]]></itunes:summary>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
