@@ -417,5 +417,18 @@
     <itunes:episodeType>full</itunes:episodeType>
     <itunes:explicit>false</itunes:explicit>
   </item>
+
+  <item>
+    <title>Week of Dec 06-13, 2026</title>
+    <description><![CDATA[TSMC breaks ground on its fifth Arizona fab, supply chain pressures from trucking costs to new Chinese controls on robot parts, and a pause at a 69 billion dollar West Virginia data center campus.]]></description>
+    <pubDate>Sun, 13 Dec 2026 20:24:06 +0000</pubDate>
+    <enclosure url="https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-dec-06---dec-13/2026.-.Week.of.Dec.06.-.Dec.13.m4a" length="36982066" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://github.com/ratchattack/Industry-Podcast/releases/download/audio-2026---week-of-dec-06---dec-13/2026.-.Week.of.Dec.06.-.Dec.13.m4a</guid>
+    <itunes:title>Week of Dec 06-13, 2026</itunes:title>
+    <itunes:summary><![CDATA[TSMC breaks ground on its fifth Arizona fab, supply chain pressures from trucking costs to new Chinese controls on robot parts, and a pause at a 69 billion dollar West Virginia data center campus.]]></itunes:summary>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
 </channel>
 </rss>
